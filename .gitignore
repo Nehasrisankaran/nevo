@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+env/
+.env
+.env.*
+node_modules/
+dist/
+build/
+.vscode/
+*.log
+backend/app/services/token_cache.bin
+backend/uploads/
